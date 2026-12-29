@@ -1,0 +1,13 @@
+# Sun and Shade Study
+
+> Sun position, building shadows, direct sun on windows and overhang depth for a small building, from one simple file.
+
+- README.md: purpose, file format, accuracy and limits
+- example.json
+- shade.py
+- sun.py
+- test_tool.py
+- tool.py
+
+Limits: Buildings are upright blocks on flat ground. Trees, hills, clouds and sky light are left out, so "direct sun" means a clear day. An overhang is treated as wider than its window.
+It reads the files you name and writes only the outputs you ask for. It uses no network.

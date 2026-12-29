@@ -1,0 +1,13 @@
+{
+  "name": "Example house, Dhaka",
+  "latitude": 23.81, "longitude": 90.41, "utc_offset": 6, "north": 0,
+  "buildings": [
+    {"name": "House", "points": [[0, 0], [12, 0], [12, 10], [0, 10]], "height": 6.4},
+    {"name": "Neighbor", "points": [[16, 0], [26, 0], [26, 14], [16, 14]], "height": 15}
+  ],
+  "windows": [
+    {"name": "South living", "x": 6, "y": 0, "facing": 180, "sill": 0.9, "width": 1.8, "height": 1.4, "overhang": {"depth": 0.6, "gap": 0.2}},
+    {"name": "West bedroom", "x": 0, "y": 5, "facing": 270, "sill": 0.9, "width": 1.5, "height": 1.4},
+    {"name": "East kitchen", "x": 12, "y": 5, "facing": 90, "sill": 1.0, "width": 1.2, "height": 1.2}
+  ]
+}
